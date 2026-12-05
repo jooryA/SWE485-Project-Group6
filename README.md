@@ -40,14 +40,14 @@ We selected the **Retail Intelligence: Customer Churn Dataset** (Kaggle, 100,000
 
 The project work is distributed among the six team members as follows. Each member is responsible for completing the assigned tasks, documenting the work, and communicating progress to the team.
 
-| Team Member| Responsibilities |
-|---|---|
-| **Danah Alsayari** | Define the problem and domain, select and describe the dataset, explain the project motivation, and document the dataset |
-| **Joory Alharbi** | Perform initial data inspection, conduct Exploratory Data Analysis (EDA), create visualizations, and summarize key insights. |
-| **Lulwah Alqadi** | Develop the preprocessing pipeline, document preprocessing steps and justifications, and prepare the dataset for modeling. |
-| **Madawi Aldayel** | Select the two supervised learning models, compare their performance, analyze the results, justify the best model, and document next steps for Phase 2. |
-| **Raghad Alabrah** | Implement and train Model 1, tune hyperparameters, and evaluate its performance using metrics and visualizations. |
-| **Latifah Almarshad** | Implement and train Model 2, tune hyperparameters, and evaluate its performance using metrics and visualizations. |
+| Team Member           | Phase 2 Responsibilities                                                                                                                                          |
+| --------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Danah Alsayari**    | Design and develop the Interactive Executive Decision-Making Interface, integrate ML models and visual analytics, and implement the executive dashboard (Part C). |
+| **Joory Alharbi**     | Develop and implement the Generative AI component, integrate the LLM API, and generate AI-powered strategic explanations.                                         |
+| **Lulwah Alqadi**     | Implement the Gaussian Mixture Model (GMM), determine the optimal number of clusters, evaluate clustering performance, and interpret cluster profiles.            |
+| **Madawi Aldayel**    | Implement the K-Means clustering model, tune its parameters, evaluate clustering performance, and interpret the results.                                          |
+| **Raghad Alabrah**    | Handle Prompt Selection & Justification, compare prompt templates, evaluate their effectiveness, and justify the selected prompts.                                |
+| **Latifah Almarshad** | Develop and implement the Generative AI component, integrate the LLM API, and generate AI-powered strategic explanations.                                         |
 
 
 
@@ -60,12 +60,21 @@ The tools were used for the following purposes, where applicable:
 - **Documentation and Writing:** Improving the clarity, grammar, and organization of project documentation.
 - **Code Debugging:** Assisting with investigating errors.
 
-## Executive Decision-Making Interface & Dashboard
+
+
+# Executive Decision-Making Interface & Dashboard
 
 The project includes an interactive executive dashboard that integrates customer churn predictions, customer segmentation, and GenAI-supported retention insights to support customer retention decisions.
 
-- **Live Dashboard:** [https://ui-p2iak52wy-danah7.vercel.app/](https://ui-p2iak52wy-danah7.vercel.app/)
-- **UI Repository:** [https://github.com/DanahAlsayari/ui](https://github.com/DanahAlsayari/ui)
+## Setup and Accessing the Dashboard
+The project dashboard is hosted online and ready to use. No local setup is required.
+
+Simply click the link below to access the live application:
+
+- **Live Dashboard:** [https://ui-p2iak52wy-danah7.vercel.app/](https://ui-danah7.vercel.app/?_vercel_share=LQp6Z6Dx5rpOS9TTGbLAATJLcLSyQYA3)
+
+If you would like to explore the source code, you can visit our GitHub repository:
+- **Repository:** [https://github.com/DanahAlsayari/ui](https://github.com/DanahAlsayari/ui)
 
 ### Dashboard Features
 
@@ -73,17 +82,23 @@ The project includes an interactive executive dashboard that integrates customer
   
   ![Overview Dashboard Screenshot](ui_screenshots/overview-dashboard.png)
 
-- **Churn Prediction:** Uses the Phase 1 baseline Logistic Regression model to predict customer churn and display the churn probability and prediction confidence.
+- **Churn Prediction & GenAI Explanation:** Predicts customer churn using Logistic Regression and displays the predicted status and churn probability.Uses Zero-Shot or Few-Shot prompting to generate an AI-powered explanation, including Risk Summary, Retention Recommendations, and Strategic Rationale, based on the customer's churn prediction and K-Means and GMM segments.
 
   ![Churn Prediction Screenshot](ui_screenshots/churn-prediction.png)
+  ![Churn Prediction Screenshot](ui_screenshots/genAI.png)
 
-- **Customer Segmentation:** Uses the Phase 2 K-Means model to identify customer segments, visualize their profiles, and present recommended retention actions.
+- **K-mean Customer Segmentation:** Uses the K-Means model to identify customer segments, visualize their profiles, and present recommended retention actions.
 
-  ![Customer Segmentation Screenshot](ui_screenshots/customer-segmentation.png)
+  ![Customer Segmentation Screenshot](ui_screenshots/customer-segmentation1.png)
+ ![Customer Segmentation Screenshot](ui_screenshots/customer-segmentation2.png)
+  ![Customer Segmentation Screenshot](ui_screenshots/customer-segmentation3.png)
 
-- **GenAI Retention Insights:** Generates a risk summary, actionable retention recommendations, and a strategic rationale based on prediction results and selected customer attributes.
+- **GMM Customer Segmentation:** Uses the Gaussian Mixture Model (GMM) to assign customers to segments, display their membership confidence, and explain each segment's characteristics.
 
-  ![GenAI Retention Insights Screenshot](ui_screenshots/genai-retention-insights.png)
+
+  ![GMM Screenshot](ui_screenshots/GMM1.png)
+ ![GMM Screenshot](ui_screenshots/GMM2.png)
+  ![GMM Screenshot](ui_screenshots/GMM3.png)
 
 ### Visual Analytics Integration
 
@@ -93,6 +108,9 @@ The dashboard incorporates interactive visual analytics components to help users
   
   ![Scenario Sliders Screenshot](ui_screenshots/scenario-sliders.png)
 
+- **Threshold Slider:**  Allows users to set a percentage threshold (0–100%) to filter clusters based on the selected customer attribute and condition. It compares the threshold against each cluster’s average attribute value and displays the matching clusters dynamically.
+   ![Scenario Sliders Screenshot](ui_screenshots/scenario-sliders1.png)
+
 - **Confidence Metrics:** Display the prediction confidence alongside the churn probability to help users interpret the model's output.
 
   ![Confidence Metrics Screenshot](ui_screenshots/confidence-metrics.png)
@@ -100,40 +118,3 @@ The dashboard incorporates interactive visual analytics components to help users
 - **KPI Summaries:** Present key business indicators, including the overall churn rate, number of churned customers, and highest-risk customer segment.
 
   ![KPI Summaries Screenshot](ui_screenshots/overview-dashboard.png)
-
-### Setup and Execution
-
-The project provides two options for accessing and running the dashboard:
-
-**Option 1: Access the Live Dashboard**
-
-You can access the deployed application directly through this link ([https://ui-p2iak52wy-danah7.vercel.app/](https://ui-p2iak52wy-danah7.vercel.app/)) without downloading or installing the project locally.
-
-**Option 2: Download and Run Locally**
-
-You can download or clone the project repository and run the application in your local development environment. The repository includes the project source code and backend requirements needed for local setup.
-
-For local execution, you need to configure the required environment variables and install the frontend and backend dependencies before starting the respective services. Additional setup instructions are provided below.
-
-#### Local Setup Instructions
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/DanahAlsayari/ui.git
-   cd ui
-   ```
-
-2. **Start the Backend:**
-   ```bash
-   cd backend
-   pip install -r requirements.txt
-   uvicorn main:app --reload
-   ```
-
-3. **Start the Frontend:** Open a new terminal in the project root and run:
-   ```bash
-   npm install
-   npm run dev
-   ```
-
-4. **Add the .env File:** Place the `.env` file we sent you inside the `backend` folder in the cloned repository.
