@@ -43,11 +43,11 @@ The project work is distributed among the six team members as follows. Each memb
 | Team Member           | Phase 2 Responsibilities                                                                                                                                          |
 | --------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Danah Alsayari**    | Design and develop the Interactive Executive Decision-Making Interface, integrate ML models and visual analytics, and implement the executive dashboard (Part C). |
-| **Joory Alharbi**     | Develop and implement the Generative AI component, integrate the LLM API, and generate AI-powered strategic explanations.                                         |
+| **Joory Alharbi**     | Development, testing, and evaluation of the generative AI component using structured prompt engineering to transform machine learning outputs into actionable business insights and personalized customer retention recommendations.                                         |
 | **Lulwah Alqadi**     | Implement the Gaussian Mixture Model (GMM), determine the optimal number of clusters, evaluate clustering performance, and interpret cluster profiles.            |
 | **Madawi Aldayel**    | Implement the K-Means clustering model, tune its parameters, evaluate clustering performance, and interpret the results.                                          |
 | **Raghad Alabrah**    | Handle Prompt Selection & Justification, compare prompt templates, evaluate their effectiveness, and justify the selected prompts.                                |
-| **Latifah Almarshad** | Develop and implement the Generative AI component, integrate the LLM API, and generate AI-powered strategic explanations.                                         |
+| **Latifah Almarshad** | Development, testing, and evaluation of the generative AI component using structured prompt engineering to transform machine learning outputs into actionable business insights and personalized customer retention recommendations.                            |
 
 
 
@@ -108,7 +108,7 @@ The dashboard incorporates interactive visual analytics components to help users
   
   ![Scenario Sliders Screenshot](ui_screenshots/scenario-sliders.png)
 
-- **Threshold Slider:**  Allows users to set a percentage threshold (0–100%) to filter clusters based on the selected customer attribute and condition. It compares the threshold against each cluster’s average attribute value and displays the matching clusters dynamically.
+- **interactive scenario filters:**  Allows users to set a percentage threshold (0–100%) to filter clusters based on the selected customer attribute and condition. It compares the threshold against each cluster’s average attribute value and displays the matching clusters dynamically.
    ![Scenario Sliders Screenshot](ui_screenshots/scenario-sliders1.png)
 
 - **Confidence Metrics:** Display the prediction confidence alongside the churn probability to help users interpret the model's output.

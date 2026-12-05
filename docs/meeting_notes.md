@@ -62,3 +62,53 @@
 - **Raghad:** Took responsibility for creating and organizing the `plots/` folder.
 - **Raghad and Latifah:** Created the `evaluation_results/` folder.
 - The team reviewed the project deliverables to ensure that the required files and folders were included before submission.
+
+# Phase 2 Meeting Notes
+ 
+## Meeting 5: Phase 2 Requirements Review and Task Distribution
+ 
+**Date:** November 4, 2026
+ 
+### Discussion Points
+- The team reviewed the Phase 2 requirements and discussed the expected deliverables.
+- The team discussed the three main components: Unsupervised Learning, Generative AI, and the Interactive Executive Dashboard.
+- The team discussed the distribution of tasks among members.
+ 
+### Decisions
+- The team agreed on the distribution of tasks and responsibilities for Phase 2.
+- The team agreed to review and discuss the results of each component together.
+ 
+---
+ 
+## Meeting 6: Progress Review and Results Discussion
+ 
+**Date:** November 21, 2026
+ 
+### Discussion Points
+- The team reviewed the progress of each component in Phase 2.
+- Team members discussed the selected unsupervised learning algorithms and their initial results.
+- The team discussed the design of both prompt templates and the approach used to evaluate and compare their outputs.
+
+ 
+### Decisions
+- The team agreed to continue refining and evaluating the implemented components.
+
+ 
+---
+ 
+## Meeting 7: Final Review and Submission Preparation
+ 
+**Date:** December 3, 2026
+ 
+### Discussion Points
+- The team reviewed the completed work and checked it against the Phase 2 requirements.
+- The team reviewed the unsupervised learning results, Generative AI evaluation, and final prompt selection.
+- The team reviewed the executive dashboard and verified the integration of the system components.
+- The team reviewed the GitHub repository structure, documentation, and required deliverables before submission.
+ 
+### Decisions and Action Items
+- The team agreed to address any remaining issues before submission.
+- The team agreed to ensure that all required files and documentation were included in the GitHub repository.
+- The team agreed to finalize the project deliverables and prepare them for submission.
+ 
+---
